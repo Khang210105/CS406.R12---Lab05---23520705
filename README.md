@@ -34,7 +34,7 @@ project/
 
 ## 3. Cấu hình đường dẫn
 
-Mở file `app_upload_image_auto_gt.py` và kiểm tra các biến:
+Mở file `app.py` và kiểm tra các biến:
 
 ```python
 MODEL_PATH = Path("./yolo/runs/mask_detection/weights/best.pt")
