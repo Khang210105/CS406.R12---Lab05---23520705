@@ -18,14 +18,15 @@
 ## 2. Cấu trúc thư mục
 
 ```text
-project/
-├── app_upload_image_auto_gt.py
+lab05/
+├── app.py
 ├── yolo/
 │   └── runs/
 │       └── mask_detection/
 │           └── weights/
 │               └── best.pt
 └── MaskFaceDataset_YOLO/
+    |___images/
     └── labels/
         ├── train/
         ├── val/
@@ -70,7 +71,7 @@ pip install ultralytics gradio opencv-python
 Mở Terminal tại thư mục dự án và chạy:
 
 ```bash
-python app_upload_image_auto_gt.py
+python app.py
 ```
 
 Sau khi khởi chạy, truy cập địa chỉ:
